@@ -1,0 +1,8 @@
+**/__pycache__/
+/images
+/plots
+/env
+/data
+physionet.org/
+.github
+/sources
